@@ -1,0 +1,114 @@
+/* Osnovni stilovi */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f4f4f4;
+    animation: fadeIn 1s ease-in;
+}
+
+header {
+    background: #004080;
+    color: #fff;
+}
+
+/* Navigacija */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    position: relative;
+}
+
+.navbar .logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.menu li {
+    position: relative;
+}
+
+.menu li a {
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+    display: block;
+    transition: background 0.3s;
+}
+
+.menu li a:hover {
+    background: #0066cc;
+}
+
+/* Dropdown meni */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #004080;
+    min-width: 150px;
+    z-index: 1;
+    top: 50px;
+}
+
+.dropdown-content li a {
+    padding: 10px 15px;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* Responzivni meni */
+.menu-icon {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+#menu-toggle {
+    display: none;
+}
+
+@media screen and (max-width: 768px) {
+    .menu {
+        flex-direction: column;
+        display: none;
+        width: 100%;
+    }
+    .menu li {
+        text-align: center;
+    }
+    .menu li a {
+        padding: 10px;
+    }
+    #menu-toggle:checked + .menu-icon + .menu {
+        display: flex;
+    }
+    .menu-icon {
+        display: block;
+        color: white;
+    }
+}
+
+/* Footer */
+footer {
+    background: #00264d;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Animacije */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
